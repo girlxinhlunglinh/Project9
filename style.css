@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header img {
+  width: 100%;
+}
+.header2 {
+  padding: 3px 15px;
+  background-color: blueviolet;
+  text-align: center;
+  font-size: 23px;
+}
+.header2 p {
+  font-weight: bold;
+  font-style: italic;
+  margin-bottom: 7px;
+}
+.header2 button {
+  background-color: rgb(206, 159, 72);
+  border: 1px solid rgb(158, 82, 105);
+  font-size: 15px;
+  box-shadow: none;
+  margin: 5px 30px;
+  padding: 7px 50px;
+  border-radius: 5px;
+}
+.header2 a {
+  text-decoration: none;
+  color: black;
+  font-weight: 530;
+}
+a:visited {
+  color: red;
+}
+.box {
+  display: flex;
+  gap: 20px;
+}
+.item2 {
+  width: 20%;
+  height: 500px;
+  overflow-y: auto;
+}
+.item1 {
+  width: 80%;
+  height: 500px;
+  border: 1px solid black;
+  overflow-y: auto; /* Mỗi khung có thanh cuộn riêng */
+}
+.khung1 {
+  border: 0.5px solid;
+  height: 200px;
+  overflow-y: auto;
+}
+.p11,
+.p12,
+.p13,
+.p14 {
+  text-align: center;
+  padding: 7px;
+  margin-bottom: 5px;
+  font-size: 19px;
+  font-weight: bold;
+}
+.image1 {
+  float: left; /* Đẩy ảnh sang trái */
+  width: 110px;
+  margin-right: 15px; /* Tạo khoảng cách với chữ */
+}
+.p11 {
+  background: pink;
+}
+.p12 {
+  background: rgb(144, 146, 223);
+}
+.p13 {
+  background: rgb(132, 204, 123);
+}
+.p14 {
+  background: rgb(209, 201, 85);
+}
+.p2 {
+  font-size: 20px;
+  line-height: 2;
+}
+.image2 {
+  width: 250px;
+  margin: 5px 0;
+}
+.khung2 {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  border: 0.5px solid;
+  height: 250px;
+  overflow-y: auto;
+}
+.footer {
+  background: rgb(115, 190, 187);
+  text-align: center;
+  line-height: 1.5;
+}
+@media (max-width: 768px) {
+  .box {
+    flex-direction: column; /* Chuyển thành xếp dọc */
+  }
+  .item1,
+  .item2 {
+    width: 100%;
+    height: auto;
+  }
+  .item2 {
+    display: flex;
+  }
+  .header2 {
+    font-size: 20px;
+  }
+  .header2 button {
+    font-size: 12px;
+    margin: 5px 10px;
+    padding: 7px 20px;
+  }
+  .p2 {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .image2 {
+    width: 100px;
+    margin: 5px 0;
+  }
+  .khung2 {
+    font-size: 15px;
+    height: 150px;
+  }
+}
